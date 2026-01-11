@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Conference App</string>
+    <string name="title_registration">Participant Registration</string>
+    <string name="title_verification">Participant Verification</string>
+    
+
+    <string name="title_conference_info">About Conference</string>
+    <string name="hint_user_id">User ID (Unique)</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="label_title">Title:</string>
+    <string name="label_registration_type">Registration Type:</string>
+    <string name="btn_save">Register</string>
+    <string name="msg_saved">Participant Saved!</string>
+    <string name="err_missing_fields">Please fill all fields</string>
+    
+
+    <string name="hint_verify_id">Enter User ID to Verify</string>
+    <string name="btn_verify">Verify</string>
+    <string name="msg_user_not_found">User Not Found</string>
+    <string name="msg_user_verified">User Verified!</string>
+    <string name="label_name">Name: %1$s</string>
+    <string name="label_type">Type: %1$s</string>
+    
+
+    <string name="btn_goto_registration">Go to Registration</string>
+    <string name="btn_goto_verification">Go to Verification</string>
+    <string name="btn_back">Back</string>
+</resources>
